@@ -4,3 +4,12 @@
 
 The goal of this wiki is to display how things actually work in the simulation. There are several moving components that work together to make up the entirety of the sim. Each topic will be divided by what system said topic belongs to.  
 
+## Topics
+Entity System  
+Item System  
+Map System  
+World Object System  
+Personality System  
+Species System  
+World System  
+
