@@ -8,8 +8,8 @@ The goal of this wiki is to display how things actually work in the simulation. 
 [Entity System](https://github.com/jay4842/sim-engine/wiki/Entity-System)  
 [Item System](https://github.com/jay4842/sim-engine/wiki/Item-System)  
 [Map System](https://github.com/jay4842/sim-engine/wiki/Map-System)  
-[World Object System](https://github.com/jay4842/sim-engine/wiki/World-Object-System)  
 [Personality System](https://github.com/jay4842/sim-engine/wiki/Personality-System)  
 [Species System](https://github.com/jay4842/sim-engine/wiki/Species-System)  
+[World Object System](https://github.com/jay4842/sim-engine/wiki/World-Object-System)  
 [World System](https://github.com/jay4842/sim-engine/wiki/World-System)  
 
